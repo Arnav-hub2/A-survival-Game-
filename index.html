@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1793: The Baker of Paris</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Special+Elite&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <header>
+            <h1>1793: CITIZEN BAKER</h1>
+            <div id="date-display">September 29, 1793</div>
+        </header>
+
+        <section id="sensory-status" class="sensory-panel">
+            <div class="sense-item">
+                <span class="icon">👃</span> <span id="smell-text">The stale air reeks of unwashed bodies and fear.</span>
+            </div>
+            <div class="sense-item">
+                <span class="icon">👂</span> <span id="sound-text">Distant shouting from the Convention.</span>
+            </div>
+        </section>
+
+        <main id="story-area">
+            <div id="story-text" class="fade-in">
+                <!-- Story content goes here -->
+            </div>
+        </main>
+
+        <section id="interaction-area">
+            <div id="choices" class="choice-container">
+                <!-- Buttons injected by JS -->
+            </div>
+        </section>
+
+        <footer id="stats-panel">
+            <div class="stat-box" title="Available Francs">
+                <span class="label">Livres:</span> <span id="money-stat">0</span>
+            </div>
+            <div class="stat-box" title="If this hits 100, you die.">
+                <span class="label">Hunger:</span> 
+                <div class="progress-bar"><div id="hunger-bar" style="width: 0%"></div></div>
+            </div>
+            <div class="stat-box" title="If this hits 100, guillotine.">
+                <span class="label">Suspicion:</span> 
+                <div class="progress-bar"><div id="suspicion-bar" style="width: 0%"></div></div>
+            </div>
+            <div class="stat-box wide">
+                <span class="label">Inventory:</span> <span id="inventory-list">None</span>
+            </div>
+        </footer>
+    </div>
+    <div id="overlay" class="hidden"></div>
+    <script src="script.js"></script>
+</body>
+</html>
